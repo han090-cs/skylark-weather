@@ -29,7 +29,7 @@ Your device location is only used in your browser to request a forecast; this ap
 
 ## Run locally
 
-Requires Node.js 20+.
+Requires Node.js 20.19+ (or 22.12+).
 
 ```bash
 git clone https://github.com/han090-cs/skylark-weather.git
@@ -46,9 +46,9 @@ npm run check
 
 ## Deploy to GitHub Pages
 
-1. Create a repo named `skylark-weather` under `han090-cs` and push this code to `main`.
-2. Go to **Settings → Pages → Build and deployment → Source: GitHub Actions**.
-3. The included workflow builds and publishes automatically on every push.
+1. Push to `main`.
+2. In **Settings → Pages → Build and deployment**, the source is **GitHub Actions**.
+3. The included workflow (`.github/workflows/deploy-pages.yml`) builds and publishes automatically on every push.
 
 Site URL: `https://han090-cs.github.io/skylark-weather/`
 
